@@ -1,7 +1,7 @@
 {
   "name": "cloudcmd-electron",
   "productName": "cloudcmd",
-  "version": "20.0.1",
+  "version": "20.0.2",
   "type": "module",
   "private": true,
   "changelog": false,
